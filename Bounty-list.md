@@ -1,5 +1,5 @@
 # Aria work and improvements
-Aria still needs work to reach its full potential. Lots of work went into Aria and many of the features are functional. But there are still bugs that features that need polish. This list is not complete, but is a good start in determining the work left.
+Aria still needs work to reach its full potential. Lots of work went into Aria and many of the features are functional. But there are still bugs and features that need polish. This list is not complete, but is a good start in determining the work left.
 
 ### Aria while in development
 [Aria teaser - Large GIF on GDrive](https://drive.google.com/file/d/19AjXwe6oYV2RmbOfLrgnGGLwzelx9Cpd/view)
@@ -23,6 +23,7 @@ https://protozefoss.github.io/
 - [ ] Explicit **mobile** mode, explicit **desktop** mode (with toggle setting in cookie).
 - [ ] Board Comment mode - great for CG.com comment improvements (renders a board, original game PGN with an interactive variation and annotation)
 - [ ] "Share mode" that creates an image of the board (options for score and annotation) linking back to the page (great for sharing on social media)
+- [ ] NEW PGN engine in webASM (pure C) implementation with a nice JS interface.
 
 ### Pages (for integrating websites)
 - [ ] More interactive examples showing how to use Aria in different situations, great for websites using Aria
