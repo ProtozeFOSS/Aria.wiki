@@ -15,16 +15,16 @@ https://www.chessgames.com/perl/chessgame?gid=1954796&m=16
 https://protozefoss.github.io/
 
 ## Missing Features (general):
+- [ ] Proper "Loading" state to display while the engine runs the PGN and the board and UX load.
 - [ ] Choose a better starting font size (based on room available)
 - [ ] Sizing only effects board, sizing should be allowed for all components (board, score, controls, header)
 - [ ] Easier to scale font size to users preference (slider or wheel)
-- [ ] Annotations can be Added, changed, or removed
+- [ ] UX Enhancement - Annotations can be Added, changed, or removed
 - [ ] PGN Export (with additional annotations and variations by user included)
 - [ ] Explicit **mobile** mode, explicit **desktop** mode (with toggle setting in cookie).
-- [ ] Board Comment mode - great for CG.com comment improvements (renders a board, original game PGN with an interactive variation and annotation)
+- [ ] Board Comment mode - renders a small board with the original game PGN and an interactive variation with user provided annotation
 - [ ] "Share mode" that creates an image of the board (options for score and annotation) linking back to the page (great for sharing on social media)
 - [ ] NEW PGN engine in webASM (pure C) implementation with a nice JS interface.
-- [ ] Proper "Loading" state to display while the engine runs the PGN and the board and UX load.
 
 ### Pages (for integrating websites)
 - [ ] More interactive examples showing how to use Aria in different situations, great for websites using Aria
@@ -46,6 +46,7 @@ https://protozefoss.github.io/
 - [ ] Remove code for header inject and leave that for the wrapper website
 
 ## Bugs:
+- [ ] Some features are still "disabled" because they need more work
 - [ ] Components load all at once instead of using injection.
 - [ ] Variations are not easily accessible or obvious to new users.
 - [ ] Scorecard resize logic does not work properly
