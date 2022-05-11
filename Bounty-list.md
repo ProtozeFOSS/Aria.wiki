@@ -47,6 +47,7 @@ https://protozefoss.github.io/
 
 ## Bugs:
 - [ ] Some features are still "disabled" because they need more work
+- [ ] Board cell Notations do not properly resize with the board
 - [ ] Components load all at once instead of using injection.
 - [ ] Variations are not easily accessible or obvious to new users.
 - [ ] Scorecard resize logic does not work properly
