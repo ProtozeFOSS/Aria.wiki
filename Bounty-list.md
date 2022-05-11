@@ -24,6 +24,7 @@ https://protozefoss.github.io/
 - [ ] Board Comment mode - great for CG.com comment improvements (renders a board, original game PGN with an interactive variation and annotation)
 - [ ] "Share mode" that creates an image of the board (options for score and annotation) linking back to the page (great for sharing on social media)
 - [ ] NEW PGN engine in webASM (pure C) implementation with a nice JS interface.
+- [ ] Proper "Loading" state to display while the engine runs the PGN and the board and UX load.
 
 ### Pages (for integrating websites)
 - [ ] More interactive examples showing how to use Aria in different situations, great for websites using Aria
@@ -45,6 +46,7 @@ https://protozefoss.github.io/
 - [ ] Remove code for header inject and leave that for the wrapper website
 
 ## Bugs:
+- [ ] Components load all at once instead of using injection.
 - [ ] Variations are not easily accessible or obvious to new users.
 - [ ] Scorecard resize logic does not work properly
 - [ ] When switching games and the auto play timer is going, the engine has a race condition with setting up the game before the next change
